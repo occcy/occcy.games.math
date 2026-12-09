@@ -219,8 +219,8 @@ public struct Mat4x4 {
     }
 
     public static Mat4x4 CreateLookAt(Vec3f camPos, Vec3f camDst, Vec3f camUp) {
-        Vec3f v = Vec3f.Norm(camPos - camDst);
-        Vec3f v2 = Vec3f.Norm(Vec3f.Cross(camUp, v));
+        Vec3f v = (camPos - camDst).Norm();
+        Vec3f v2 = Vec3f.Cross(camUp, v).Norm();
         Vec3f v3 = Vec3f.Cross(v, v2);
         Mat4x4 res = Mat4x4.Zero;
         res.M11 = v2.X;
@@ -482,6 +482,7 @@ public struct Mat4x4 {
 
     public float[] ToArray() =>
         _m = _m ?? [M11, M12, M13, M14, M21, M22, M23, M24, M31, M32, M33, M34, M41, M42, M43, M44];
+
 }
 
 #pragma warning restore IDE0290
