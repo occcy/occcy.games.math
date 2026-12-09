@@ -17,6 +17,7 @@
 		<Authors>Björn Albowitz</Authors>
 		<Copyright>Copyright (c) 2026, Björn Albowitz</Copyright>
 		<PackageLicenseExpression>BSD-2-Clause</PackageLicenseExpression>
+		<PackageReadmeFile>readme.md</PackageReadmeFile>
 		<PackageProjectUrl>https://github.com/occcy/occcy.games.math</PackageProjectUrl>
 		<PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
 		<IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
@@ -31,7 +32,10 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<None Include="../LICENSE" Pack="true" PackagePath="" />
+		<None Include="../LICENSE" Pack="true" PackagePath="/" />
+		<None Include="../readme.md" Pack="true" PackagePath="/" />
+	</ItemGroup>
+	<ItemGroup>
 		<Compile Include="Mat4x4.cs"/>
 		<Compile Include="MathExt.cs"/>
 		<Compile Include="Vec2f.cs"/>
