@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>.net10.0</TargetFramework>
+		<RootNamespace>Occcy.Games</RootNamespace>
+		<AssemblyName>Occcy.Games.Math</AssemblyName>
+		<ImplicitUsings>disable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<EnableDefaultItems>false</EnableDefaultItems>
+		<Platforms>x64</Platforms>
+	</PropertyGroup>
+	<PropertyGroup>
+		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+		<Description>Math Functions</Description>
+		<PackageId>Occcy.Games.Math</PackageId>
+		<PackageTags>Math Vector Matrix</PackageTags>
+		<VersionPrefix>1.0.0-alpha.1</VersionPrefix>
+		<Authors>Björn Albowitz</Authors>
+		<Copyright>Copyright (c) 2026, Björn Albowitz</Copyright>
+		<PackageLicenseExpression>BSD-2-Clause</PackageLicenseExpression>
+		<PackageProjectUrl></PackageProjectUrl>
+		<PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
+		<IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+	</PropertyGroup>
+	<PropertyGroup Condition="'$(Configuration)'=='Release'">
+		<DebugType>none</DebugType>
+		<DebugSymbols>false</DebugSymbols>
+		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+	</PropertyGroup>
+	<PropertyGroup Condition="'$(Configuration)'=='Debug'">
+		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Include="../LICENSE" Pack="true" PackagePath="" />
+		<Compile Include="Mat4x4.cs"/>
+		<Compile Include="MathExt.cs"/>
+		<Compile Include="Vec2f.cs"/>
+		<Compile Include="Vec2i.cs"/>
+		<Compile Include="Vec3f.cs"/>
+		<Compile Include="Vec4f.cs"/>
+	</ItemGroup>
+</Project>
+
