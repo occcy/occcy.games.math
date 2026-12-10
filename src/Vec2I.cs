@@ -63,9 +63,9 @@ public struct Vec2i :
     public readonly Vec2i Neg() => new(-X, -Y);
 
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
-    public readonly float Len() => MathExt.Sqrt(X * X + Y * Y);
+    public readonly float Len() => MathExt.Sqrt((float)X * X + (float)Y * Y);
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
-    public readonly int LenInt() => (int)MathExt.Sqrt(X * X + Y * Y);
+    public readonly int LenInt() => (int)MathExt.Sqrt((float)X * X + (float)Y * Y);
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
     public readonly long LenSqr() => (long)X * X + (long)Y * Y;
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
