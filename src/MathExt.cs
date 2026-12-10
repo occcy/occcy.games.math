@@ -27,7 +27,7 @@ public static class MathExt {
 
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
     public static T Min<T>(T v1, T v2, T v3) where T : IComparisonOperators<T, T, bool>
-        => v1 < v2 && v1 < v3 ? v1 : v2 < v1 && v2 < v3 ? v2 : v3;
+        => Min(Min(v1, v2), v3);
 
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
     public static T Max<T>(T v1, T v2) where T : IComparisonOperators<T, T, bool>
@@ -35,8 +35,7 @@ public static class MathExt {
 
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
     public static T Max<T>(T v1, T v2, T v3) where T : IComparisonOperators<T, T, bool>
-        => v1 > v2 && v1 > v3 ? v1 : v2 > v1 && v2 > v3 ? v2 : v3;
-
+        => Max(Max(v1, v2), v3);
 
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
     public static float Sqrt(float r) => SMathF.Sqrt(r);
