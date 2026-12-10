@@ -13,7 +13,7 @@
 		<Description>Math Functions</Description>
 		<PackageId>Occcy.Games.Math</PackageId>
 		<PackageTags>Math Vector Matrix</PackageTags>
-		<VersionPrefix>1.0.0</VersionPrefix>
+		<VersionPrefix>1.0.1</VersionPrefix>
 		<Authors>Björn Albowitz</Authors>
 		<Copyright>Copyright (c) 2026, Björn Albowitz</Copyright>
 		<PackageLicenseExpression>BSD-2-Clause</PackageLicenseExpression>
